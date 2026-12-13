@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://21u0xm2gggx5"]
+[gd_scene format=3 uid="uid://21u0xm2gggx5"]
 
 [ext_resource type="Script" uid="uid://cnaesh0m7hsfk" path="res://main/navigation_node.gd" id="1_ek18j"]
 [ext_resource type="Script" uid="uid://dlajrsuguf2m2" path="res://main/create_profile.gd" id="1_lpcsl"]
@@ -8,15 +8,15 @@
 [ext_resource type="PackedScene" uid="uid://c1k0iiq4gbaro" path="res://ui_components/button_rounded.tscn" id="5_o6o41"]
 [ext_resource type="AudioStream" uid="uid://begygqtsdto4l" path="res://ui_components/audio/err_1.wav" id="8_fakki"]
 
-[node name="NavigationNode" type="Node2D"]
+[node name="NavigationNode" type="Node2D" unique_id=1430490922]
 script = ExtResource("1_ek18j")
 metadata/_custom_type_script = "uid://cnaesh0m7hsfk"
 
-[node name="CreateProfile" type="Node2D" parent="."]
+[node name="CreateProfile" type="Node2D" parent="." unique_id=738939066]
 script = ExtResource("1_lpcsl")
 metadata/_custom_type_script = "uid://cnaesh0m7hsfk"
 
-[node name="TxtUsername" type="LineEdit" parent="CreateProfile"]
+[node name="TxtUsername" type="LineEdit" parent="CreateProfile" unique_id=276055917]
 offset_left = 40.0
 offset_top = 300.0
 offset_right = 449.0
@@ -26,7 +26,7 @@ placeholder_text = "Skriv ditt namn här"
 max_length = 30
 clear_button_enabled = true
 
-[node name="LblTitle" type="Label" parent="CreateProfile"]
+[node name="LblTitle" type="Label" parent="CreateProfile" unique_id=2105514951]
 offset_left = 39.0
 offset_top = 22.0
 offset_right = 452.0
@@ -35,7 +35,7 @@ theme = ExtResource("1_u2ijj")
 theme_override_font_sizes/font_size = 87
 text = "Ny användare"
 
-[node name="LblNewUserDesc" type="Label" parent="CreateProfile"]
+[node name="LblNewUserDesc" type="Label" parent="CreateProfile" unique_id=877639835]
 offset_left = 130.0
 offset_top = 402.0
 offset_right = 356.0
@@ -49,7 +49,7 @@ Max 30 tecken"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="LblNewUser" type="Label" parent="CreateProfile"]
+[node name="LblNewUser" type="Label" parent="CreateProfile" unique_id=1917655572]
 offset_left = 65.0
 offset_top = 206.0
 offset_right = 419.0
@@ -60,21 +60,21 @@ theme_override_fonts/font = ExtResource("2_uale7")
 theme_override_font_sizes/font_size = 51
 text = "Användarnamn"
 
-[node name="BtnCreateUser" parent="CreateProfile" instance=ExtResource("5_o6o41")]
+[node name="BtnCreateUser" parent="CreateProfile" unique_id=1154927444 instance=ExtResource("5_o6o41")]
 offset_left = 38.0
 offset_top = 616.0
 offset_right = 218.0
 offset_bottom = 716.0
 text = "Okej!"
 
-[node name="BtnCancel" parent="CreateProfile" instance=ExtResource("5_o6o41")]
+[node name="BtnCancel" parent="CreateProfile" unique_id=1644250696 instance=ExtResource("5_o6o41")]
 offset_left = 268.0
 offset_top = 616.0
 offset_right = 448.0
 offset_bottom = 716.0
 text = "Avbryt"
 
-[node name="OnscreenKeyboard" type="PanelContainer" parent="CreateProfile"]
+[node name="OnscreenKeyboard" type="PanelContainer" parent="CreateProfile" unique_id=457897742]
 visible = false
 offset_left = 1.0
 offset_top = 594.0
@@ -86,7 +86,7 @@ custom_layout_file = "res://ui_components/keyboard_layout_se.json"
 set_tool_tip = false
 metadata/_custom_type_script = "uid://b4iyugb7npy5h"
 
-[node name="AudioFailure" type="AudioStreamPlayer" parent="CreateProfile"]
+[node name="AudioFailure" type="AudioStreamPlayer" parent="CreateProfile" unique_id=1731076245]
 stream = ExtResource("8_fakki")
 
 [connection signal="focus_entered" from="CreateProfile/TxtUsername" to="CreateProfile" method="_show_keyboard"]

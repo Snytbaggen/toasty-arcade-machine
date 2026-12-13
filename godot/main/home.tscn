@@ -1,4 +1,4 @@
-[gd_scene load_steps=24 format=3 uid="uid://beso0t6qi3kj4"]
+[gd_scene format=3 uid="uid://beso0t6qi3kj4"]
 
 [ext_resource type="Script" uid="uid://cnaesh0m7hsfk" path="res://main/navigation_node.gd" id="1_u3c7t"]
 [ext_resource type="Script" uid="uid://ce81ya045pjge" path="res://main/home.gd" id="2_kilxk"]
@@ -11,27 +11,27 @@
 [ext_resource type="AudioStream" uid="uid://begygqtsdto4l" path="res://ui_components/audio/err_1.wav" id="9_m7e12"]
 [ext_resource type="Script" uid="uid://bpvn0t072yhf4" path="res://main/rgb.gd" id="9_pqnui"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m7e12"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t16e8"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pqnui"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vssx4"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dlto1"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vycur"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0oang"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6ilk6"]
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i2sby"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ahoi2"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_begyf"]
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ahoi2"]
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i2sby"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6ilk6"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_0oang"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vycur"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_dlto1"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_vssx4"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_pqnui"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_t16e8"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_m7e12"]
 
 [sub_resource type="Gradient" id="Gradient_t16e8"]
 offsets = PackedFloat32Array(0)
@@ -40,14 +40,14 @@ colors = PackedColorArray(1, 0, 0, 1)
 [sub_resource type="GradientTexture1D" id="GradientTexture1D_pqnui"]
 gradient = SubResource("Gradient_t16e8")
 
-[node name="NavigationNode2" type="Node2D"]
+[node name="NavigationNode2" type="Node2D" unique_id=953959404]
 script = ExtResource("1_u3c7t")
 metadata/_custom_type_script = "uid://cnaesh0m7hsfk"
 
-[node name="Home" type="Node2D" parent="."]
+[node name="Home" type="Node2D" parent="." unique_id=271772198]
 script = ExtResource("2_kilxk")
 
-[node name="LblTitle" type="Label" parent="Home"]
+[node name="LblTitle" type="Label" parent="Home" unique_id=1018259145]
 offset_left = 21.0
 offset_top = 22.0
 offset_right = 459.0
@@ -55,7 +55,7 @@ offset_bottom = 156.0
 theme = ExtResource("3_m7e12")
 text = "Toasträknare"
 
-[node name="LblToasts" type="Label" parent="Home"]
+[node name="LblToasts" type="Label" parent="Home" unique_id=404713537]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -74,7 +74,7 @@ text = "620"
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="LblToastsPurchased" type="Label" parent="Home"]
+[node name="LblToastsPurchased" type="Label" parent="Home" unique_id=1402745023]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -93,67 +93,67 @@ text = "Köpta toast"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="UI" type="Node2D" parent="Home"]
+[node name="UI" type="Node2D" parent="Home" unique_id=876894331]
 position = Vector2(157, 198)
 
-[node name="BtnPlay" parent="Home/UI" instance=ExtResource("5_pqnui")]
+[node name="BtnPlay" parent="Home/UI" unique_id=1397095797 instance=ExtResource("5_pqnui")]
 offset_left = 170.0
 offset_top = 412.0
 offset_right = 242.0
 offset_bottom = 484.0
-theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
-theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
-theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
-theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
-theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_ahoi2")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
 icon = ExtResource("6_kilxk")
 icon_alignment = 1
 
-[node name="BtnSettings" parent="Home/UI" instance=ExtResource("5_pqnui")]
+[node name="BtnSettings" parent="Home/UI" unique_id=438819292 instance=ExtResource("5_pqnui")]
 offset_left = -74.0
 offset_top = 412.0
 offset_right = -2.0
 offset_bottom = 484.0
-theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
-theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
-theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
-theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
-theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_ahoi2")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
 icon = ExtResource("7_u3c7t")
 icon_alignment = 1
 
-[node name="BtnInfo" parent="Home/UI" instance=ExtResource("5_pqnui")]
+[node name="BtnInfo" parent="Home/UI" unique_id=1416039402 instance=ExtResource("5_pqnui")]
 offset_left = 47.0
 offset_top = 412.0
 offset_right = 119.0
 offset_bottom = 484.0
-theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
-theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
-theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
-theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
-theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
-theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
-theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
-theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
-theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
-theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
 theme_override_styles/normal = SubResource("StyleBoxEmpty_ahoi2")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_begyf")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i2sby")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_6ilk6")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_0oang")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_vycur")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_dlto1")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_vssx4")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_pqnui")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_t16e8")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_m7e12")
 icon = ExtResource("8_kilxk")
 icon_alignment = 1
 
-[node name="BtnStatistics" type="Button" parent="Home/UI"]
+[node name="BtnStatistics" type="Button" parent="Home/UI" unique_id=1439447192]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -167,7 +167,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("3_m7e12")
 
-[node name="Title" type="Label" parent="Home/UI/BtnStatistics"]
+[node name="Title" type="Label" parent="Home/UI/BtnStatistics" unique_id=2125211585]
 layout_mode = 0
 offset_left = 95.0
 offset_top = 15.0
@@ -181,7 +181,7 @@ text = "Topplistan"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="FirstPlace" type="Label" parent="Home/UI/BtnStatistics"]
+[node name="FirstPlace" type="Label" parent="Home/UI/BtnStatistics" unique_id=184972138]
 layout_mode = 0
 offset_left = 13.0
 offset_top = 60.0
@@ -196,7 +196,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 text_overrun_behavior = 3
 
-[node name="SecondPlace" type="Label" parent="Home/UI/BtnStatistics"]
+[node name="SecondPlace" type="Label" parent="Home/UI/BtnStatistics" unique_id=1494483630]
 layout_mode = 0
 offset_left = 11.0
 offset_top = 100.0
@@ -211,7 +211,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 text_overrun_behavior = 3
 
-[node name="ThirdPlace" type="Label" parent="Home/UI/BtnStatistics"]
+[node name="ThirdPlace" type="Label" parent="Home/UI/BtnStatistics" unique_id=2124815467]
 layout_mode = 0
 offset_left = 11.0
 offset_top = 141.0
@@ -226,7 +226,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 text_overrun_behavior = 3
 
-[node name="LblInstructions" type="Label" parent="Home/UI"]
+[node name="LblInstructions" type="Label" parent="Home/UI" unique_id=1539115527]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -249,31 +249,31 @@ Scanna en ny tagg för att registrera dig."
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Error" type="Node2D" parent="Home"]
+[node name="Error" type="Node2D" parent="Home" unique_id=2020315122]
 script = ExtResource("9_pqnui")
 
-[node name="Audio" type="AudioStreamPlayer" parent="Home/Error"]
+[node name="Audio" type="AudioStreamPlayer" parent="Home/Error" unique_id=21970907]
 stream = ExtResource("9_m7e12")
 
-[node name="Parallax2D" type="Parallax2D" parent="Home/Error"]
+[node name="Parallax2D" type="Parallax2D" parent="Home/Error" unique_id=259383276]
 repeat_size = Vector2(0, 480)
 repeat_times = 2
 
-[node name="TextureRect" type="TextureRect" parent="Home/Error/Parallax2D"]
+[node name="TextureRect" type="TextureRect" parent="Home/Error/Parallax2D" unique_id=584451008]
 offset_left = 1.0
 offset_right = 481.0
 offset_bottom = 1.0
 rotation = 1.5708
 texture = SubResource("GradientTexture1D_pqnui")
 
-[node name="TextureRect2" type="TextureRect" parent="Home/Error/Parallax2D"]
+[node name="TextureRect2" type="TextureRect" parent="Home/Error/Parallax2D" unique_id=741367681]
 offset_left = 482.0
 offset_right = 962.0
 offset_bottom = 1.0
 rotation = 1.5708
 texture = SubResource("GradientTexture1D_pqnui")
 
-[node name="TimerRgb" type="Timer" parent="Home/Error"]
+[node name="TimerRgb" type="Timer" parent="Home/Error" unique_id=229416509]
 wait_time = 0.5
 
 [connection signal="button_down" from="Home/UI/BtnPlay" to="Home" method="_on_show_games_list"]

@@ -1,15 +1,15 @@
-[gd_scene load_steps=3 format=3 uid="uid://7l06ar4bvu0j"]
+[gd_scene format=3 uid="uid://7l06ar4bvu0j"]
 
 [ext_resource type="Script" uid="uid://nyx3kgc2coj7" path="res://main/main.gd" id="1_h2yge"]
 [ext_resource type="Texture2D" uid="uid://c4pyy0gi0trv7" path="res://graphics/liss_pattern.png" id="3_lquwl"]
 
-[node name="Main" type="Node2D"]
+[node name="Main" type="Node2D" unique_id=814047805]
 script = ExtResource("1_h2yge")
 
-[node name="Background" type="Node2D" parent="."]
+[node name="Background" type="Node2D" parent="." unique_id=1676047393]
 position = Vector2(150, 250)
 
-[node name="Parallax2D" type="Parallax2D" parent="Background"]
+[node name="Parallax2D" type="Parallax2D" parent="Background" unique_id=1065461509]
 repeat_size = Vector2(121, 180)
 autoscroll = Vector2(-100, -75)
 repeat_times = 7
@@ -17,21 +17,21 @@ follow_viewport = false
 ignore_camera_scroll = true
 screen_offset = Vector2(3.205, 0)
 
-[node name="Sprite2D2" type="Sprite2D" parent="Background/Parallax2D"]
+[node name="Sprite2D2" type="Sprite2D" parent="Background/Parallax2D" unique_id=1952161594]
 texture = ExtResource("3_lquwl")
 
-[node name="Content" type="Node2D" parent="."]
+[node name="Content" type="Node2D" parent="." unique_id=342852451]
 
-[node name="MarkerLeft" type="Marker2D" parent="."]
+[node name="MarkerLeft" type="Marker2D" parent="." unique_id=60901520]
 position = Vector2(-482, 0)
 
-[node name="MarkerRight" type="Marker2D" parent="."]
+[node name="MarkerRight" type="Marker2D" parent="." unique_id=1985908066]
 position = Vector2(482, 0)
 
-[node name="MarkerTop" type="Marker2D" parent="."]
+[node name="MarkerTop" type="Marker2D" parent="." unique_id=919097895]
 position = Vector2(0, -800)
 
-[node name="MarkerBottom" type="Marker2D" parent="."]
+[node name="MarkerBottom" type="Marker2D" parent="." unique_id=777323734]
 position = Vector2(0, 800)
 
-[node name="MarkerCenter" type="Marker2D" parent="."]
+[node name="MarkerCenter" type="Marker2D" parent="." unique_id=648751301]

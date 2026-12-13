@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://c5ls3wli0hrgn"]
+[gd_scene format=3 uid="uid://c5ls3wli0hrgn"]
 
 [ext_resource type="Script" uid="uid://bom3ksxo52wof" path="res://root.gd" id="1_l8v81"]
 [ext_resource type="Script" uid="uid://gk111ebeqnv1" path="res://root/read_edge_to_leds.gd" id="1_vvh5c"]
@@ -9,27 +9,27 @@
 [sub_resource type="ViewportTexture" id="ViewportTexture_pq8q7"]
 viewport_path = NodePath("GameViewport")
 
-[node name="Root" type="Node"]
+[node name="Root" type="Node" unique_id=1896388719]
 script = ExtResource("1_l8v81")
 initial_scene = ExtResource("2_vvh5c")
 
-[node name="GameViewport" type="SubViewport" parent="."]
+[node name="GameViewport" type="SubViewport" parent="." unique_id=513279465]
 physics_object_picking = true
 size = Vector2i(482, 800)
 script = ExtResource("1_vvh5c")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2064954137]
 offset_top = 481.0
 offset_right = 482.0
 offset_bottom = 1281.0
 rotation = -1.5708
 texture = SubResource("ViewportTexture_pq8q7")
 
-[node name="AudioTagScanRead" type="AudioStreamPlayer" parent="."]
+[node name="AudioTagScanRead" type="AudioStreamPlayer" parent="." unique_id=1507821265]
 stream = ExtResource("4_jnlp7")
 script = ExtResource("4_28aoi")
 
-[node name="DevLabel" type="Label" parent="."]
+[node name="DevLabel" type="Label" parent="." unique_id=1982519852]
 visible = false
 offset_left = 2.0
 offset_top = 73.0
