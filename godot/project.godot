@@ -19,6 +19,7 @@ config/features=PackedStringArray("4.8", "C#", "Forward Plus")
 RpiGpio="*res://rpi/RpiGpio.cs"
 UserDatabase="*res://db/UserDatabase.cs"
 Global="*res://global.gd"
+CenterButtonAnimator="*uid://c842rqq7adqe3"
 
 [display]
 

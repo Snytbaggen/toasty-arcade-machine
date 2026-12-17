@@ -1,6 +1,7 @@
 using System;
 using System.Device.Pwm;
 using System.Device.Spi;
+using System.IO;
 using System.Linq;
 using Godot;
 using Godot.Collections;
@@ -10,10 +11,11 @@ namespace Toastmachine.rpi;
 
 public class LedController
 {
+    private const string PwmChipName = "1f00098000.pwm";
     private const int LedCount = 32;
-    private readonly Ws28xx _neo;
-    private readonly RawPixelContainer _img;
-    private readonly PwmChannel _pwm;
+    private readonly Ws28xx? _neo;
+    private readonly RawPixelContainer? _img;
+    private readonly PwmChannel? _pwm;
 
     private float _ledBrightness = 0.25f;
     
@@ -21,9 +23,9 @@ public class LedController
     {
         try
         {
-              _pwm = PwmChannel.Create(0, 0, 10000, 0);
+              _pwm = PwmChannel.Create(FindPwmChip(), 0, 1000, 0);
               _pwm.Start();
-              _pwm.DutyCycle = 0.5f;
+              _pwm.DutyCycle = 0f;
              
              SpiConnectionSettings settings = new(1, 0)
              {
@@ -50,7 +52,7 @@ public class LedController
     
     public void UpdateCenterLed(double dutyCycle)
     {
-        if (_pwm != null) _pwm.DutyCycle = dutyCycle;
+        _pwm?.DutyCycle = dutyCycle;
     }
     
     public void UpdateLeds(Array<Color> leds)
@@ -77,7 +79,7 @@ public class LedController
     {
         try
         {
-            _neo.Update();
+            _neo?.Update();
         }
         catch (Exception ex)
         {
@@ -92,13 +94,24 @@ public class LedController
     {
         try
         {
-            _img.Clear(System.Drawing.Color.Black);
+            _img?.Clear(System.Drawing.Color.Black);
             TryUpdateLeds();
-            _pwm.Stop();
+            _pwm?.Stop();
         }
         catch (Exception ex)
         {
             GD.Print("Failed to turn off led controller: " + ex.Message);
         }
+    }
+
+    private static int FindPwmChip()
+    {
+        foreach (var chip in Directory.GetDirectories("/sys/class/pwm", "pwmchip*"))
+        {
+            var target = new DirectoryInfo(Path.Combine(chip, "device")).ResolveLinkTarget(true)?.FullName ?? "";
+            if (target.EndsWith(PwmChipName))
+                return int.Parse(Path.GetFileName(chip)["pwmchip".Length..]);
+        }
+        throw new InvalidOperationException($"No pwmchip for {PwmChipName}");
     }
 }
